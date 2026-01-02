@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I’m Esther 👋
 
-<!--
-**n0tar1n/n0tar1n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Second-year undergraduate in Data Science & Artificial Intelligence** at **Nanyang Technological University (NTU)**  
+💡 Interested in **machine learning**, **algorithms**, and **explainable AI**, with a strong focus on learning through building and research  
+🌱 Currently implementing **exact SHAP feature attribution** for Boolean machine learning models using **Sentential Decision Diagrams (SDDs)** and **d-DNNFs**, with a focus on tractable inference and algorithmic efficiency.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech & Tools
+
+**Languages**  
+- Python · Java · SQL · JavaScript  
+
+**Libraries / Frameworks**  
+- NumPy · Pandas · Matplotlib · Seaborn  
+- PyTorch · TensorFlow  
+- HuggingFace Transformers  
+
+**Tools & Platforms**  
+- Git · Linux  
+- Microsoft Azure  
+- React  
+
+---
+
+## 📫 Connect with Me
+
+💼 **LinkedIn**: https://www.linkedin.com/in/esther-ng-xin-yue  
+📧 **Email**: ENG047@e.ntu.edu.sg
